@@ -1,0 +1,4 @@
+﻿อีเมล,ชื่อ,เบอร์โทร,บทบาท,salt,รหัสผ่านเข้ารหัส
+patient@example.com,สมหญิง ตัวอย่าง,0812345678,คนไข้,9a1b3d631d09f5eee16a7ae6b0eaa719,4ce8f017a8ef2648616ca2704868104e86e6015012ed2b3aa4b5cdfed850ae3c
+doctor@example.com,นพ.ตัวอย่าง ทดสอบ,0823456789,แพทย์,20173d123ac38ab5ef6402f913880311,ea12fa7ccb0ac2198176477b56a1b120f71b7cfe63d5810eda7ec77b25fc0b56
+thanatorn.srat@gmail.net,dd,0910601194,คนไข้,1b17a31b048132bf9eb0896382b454e5,9b6cea28cc3008f5d688ff2957a91483ecf6049cc02f7183bc8b5632edbeb3c7

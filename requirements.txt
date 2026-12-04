@@ -1,0 +1,3 @@
+# The program (main.py, web_app.py) uses only the Python standard library.
+# openpyxl is needed only for tools/convert_excel.py
+openpyxl
